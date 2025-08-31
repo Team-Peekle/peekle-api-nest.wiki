@@ -36,4 +36,4 @@ Type에서 보이다 싶이 `Logger` 객체를 받는지, `LoggerService` 객체
 
 로그했을 떄 사진은 아래처럼 나옵니다. 참고하세요.
 
-<img width="1745" height="412" alt="image" src="https://github.com/user-attachments/assets/0eda06f5-0c7c-4154-a745-c36b95d4366a" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/0eda06f5-0c7c-4154-a745-c36b95d4366a" />
