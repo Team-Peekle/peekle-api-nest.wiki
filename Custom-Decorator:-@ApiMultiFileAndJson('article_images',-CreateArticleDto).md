@@ -1,3 +1,7 @@
+예시 코드입니다.
+
+article image upload 상황을 예시로 들었습니다.
+
 ```ts
   @Post('article')
   @ApiMultiFileAndJson('article_images', CreateArticleDto)
@@ -19,7 +23,7 @@
   }
 ```
 
-예시 코드입니다.
+아래 코드는 구현입니다.
 
 ```ts
 import { applyDecorators } from '@nestjs/common';
