@@ -7,4 +7,6 @@ interface BaseResponse<T> {
 }
 ```
 
-Interface 형식으로 만들어서 공유합니다. 이해 안되는 부분 있다면 DM 주세요!
+이해하기 쉽도록 Interface 형식으로 만들어서 공유합니다. 
+
+이해 안되는 부분 있다면 DM 주세요!
