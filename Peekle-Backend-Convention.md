@@ -54,11 +54,19 @@ Version Neutral Controller의 경우에는 파일명에서 versioning을 생략�
 
 설정된 바에 따라서 Style을 통일하여 주세요.
 
-## import
+## import 시 절대 경로 사용 및 순서
 
 Prettier 설정 내에 지정된 바와 같은 순서를 지켜야 합니다.
 `tsconfig.json`에 지정되어 있는 절대 경로 alias를 (ex. `@module` ) 통해서 표현할 수 있는 파일의 경우, 상대경로를 사용해서 import해서는 안됩니다.
 
 
+## TODO 사용 방법
 
+코드 작성 시에 추후에 해결할 부분은 TODO 주석을 통해 명시해두어야 합니다.
+TODO는 `// TODO: 내용` 과 같이 작성하여야 합니댜.
+
+`//` 후에 띄어쓰기 한칸 후 `TODO:`, `:` 후에 공백 한 칸을 두어야 합니다.
+띄어쓰기에 유의하여 주세요.
+
+ex. `//TODO: 나중에 해결` (X) `// TODO:나중에 해결` (X) `//TODO:나중에 해결` (X) `// TODO: 나중에 해결` (O) 
 
