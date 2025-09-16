@@ -176,7 +176,7 @@ PATCH /events/12
   - 예시: 0 (단일 파일일 경우), 5 (파일 5개 업로드)
   - 이미지 업로드 시 최대 30개(MAX_BATCH_IMAGES)를 초과할 수 없습니다.
 
-✅ 주의사항
+### 주의사항
 - domain, kind, contentType은 필수 값입니다.
 - size, totalSize, batchCount 는 선택 값이지만, 업로드 정책(최대 용량, 개수 제한 등)을 서버에서 검증하기 때문에 가능한 한 정확히 전달하는 것이 좋습니다.
 - batchCount 가 30을 초과하면 예외 발생 (ImageMaximumBatchCountExceededException)
